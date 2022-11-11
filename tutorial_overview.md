@@ -11,7 +11,6 @@ tutorial 2
 
 * migration without models
 * migration with modelstutorial 2
-----------
 
-* migration without models
-* migration with models
+
+
