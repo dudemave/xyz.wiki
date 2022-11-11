@@ -14,4 +14,4 @@ create:
 
 adding something more
 
-[[common pitfalls|WikiPage]]
+[[xxx|WikiPage]]
