@@ -14,4 +14,4 @@ create:
 
 adding something more
 
-[[xxx|WikiPage]]
+[[xxx]]
