@@ -10,7 +10,18 @@ tutorial 2
 ----------
 
 * migration without models
-* migration with modelstutorial 2
+* migration with models
+  * makemigration
+  * migrate
 
 
+Models:
+* Question-model
+* Choise-model
+* __str__
 
+Queries:
+* Question.objects.all()
+
+''manage.py sqlmigrate''
+''Django admin''
