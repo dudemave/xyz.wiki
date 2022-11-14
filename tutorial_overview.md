@@ -25,3 +25,9 @@ Queries:
 
 ''manage.py sqlmigrate''
 ''Django admin''
+
+
+
+usefull things
+--------------
+* django-extensions - runscript
