@@ -54,7 +54,7 @@ tutorial steps
 1. makemigrations & migrate
 1. filling data via shell
    1. ```Question.objects.all()```
-   1. ```create a Question object manually```
+   1. create a Question object manually
       1. ```from django.utils import timezone```
       1. ```q = Question(question_text="What's new?", pub_date=timezone.now())```
    1. ```q.save()```
