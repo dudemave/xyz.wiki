@@ -53,7 +53,18 @@ tutorial steps
 1. acctivating poll app in somesite/settings.py
 1. makemigrations & migrate
 1. filling data via shell
-   1. using xxx
+   1. Question.objects.all()
+   1. create a Question object manually
+      1. from django.utils import timezone
+      1. q = Question(question_text="What's new?", pub_date=timezone.now())
+   1. q.save()
+   1. q.id
+   1. q.question_text
+   1. q.pub_date
+   1. q.question_text = "What's up?"
+   1. q.save()
+   1. Question.objects.all()
+
 1. adding ```__str__``` function for models
 1. open:
 * adding was_published_recently
