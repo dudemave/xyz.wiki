@@ -30,7 +30,7 @@ Models:
 * Charfield
 * DateTimeField
 * Integerfield
-* __str__ - to tell which quesiton
+* ```__str__``` - to tell which quesiton
 * recent  - just to show how to assign functions to the model
 
 
