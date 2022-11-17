@@ -66,8 +66,8 @@ tutorial steps
    1. ```Question.objects.all()```
 
 1. adding ```__str__``` function for models
-1. **adding was_published_recently**
-1. ** make more queries in the shell**
+1. *adding was_published_recently*
+1. * make more queries in the shell*
 
 ```
 Question.objects.all()
