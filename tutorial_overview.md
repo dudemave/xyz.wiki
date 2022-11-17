@@ -1,3 +1,11 @@
+tutorial app outline
+--------------------
+* questions (given questions text)
+  -> multiple choise answers
+  -> evaluation of votes per multiple choise answers
+
+
+
 tutorial 1
 ----------
 
@@ -18,11 +26,49 @@ tutorial 2
 Models:
 * Question-model
 * Choise-model
-* __str__
+* Choise
+* Charfield
+* DateTimeField
+* Integerfield
+* __str__ - to tell which quesiton
+* recent  - just to show how to assign functions to the model
 
-Queries:
+
+
+Queries and value settings:
 * Question.objects.all()
+* p.question_text = "something"
+* q.save()
+* q.delete()
 
+* Question.objects.get(pk=1)    -> Object
+* Question.objects.filter(id=1) -> QuerySet
+* Question.objects.get(pub_date__year=current_year)
+
+
+tutorial steps
+--------------
+
+# creating the models in models.py
+# acctivating poll app in somesite/settings.py
+# makemigrations & migrate
+# filling data via shell
+# adding __str__ function for models
+* adding was_published_recently
+* make more queries in the shell
+
+
+tutorial 3
+----------
+
+urls
+<int:varibale name>
+
+
+tutorial 2 - leftovers
+----------------------
+
+''different database''
 ''manage.py sqlmigrate''
 ''Django admin''
 
@@ -31,3 +77,4 @@ Queries:
 usefull things
 --------------
 * django-extensions - runscript
+
