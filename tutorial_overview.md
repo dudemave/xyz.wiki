@@ -53,6 +53,7 @@ tutorial steps
 1. acctivating poll app in somesite/settings.py
 1. makemigrations & migrate
 1. filling data via shell
+1.1. using xxx
 1. adding ```__str__``` function for models
 1. open:
 * adding was_published_recently
