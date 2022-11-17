@@ -49,13 +49,13 @@ Queries and value settings:
 tutorial steps
 --------------
 
-# creating the models in models.py
-# acctivating poll app in somesite/settings.py
-# makemigrations & migrate
-# filling data via shell
-# adding __str__ function for models
-* adding was_published_recently
-* make more queries in the shell
+1. creating the models in models.py
+1. acctivating poll app in somesite/settings.py
+1. makemigrations & migrate
+1. filling data via shell
+1. adding __str__ function for models
+1. adding was_published_recently
+1. make more queries in the shell
 
 
 tutorial 3
