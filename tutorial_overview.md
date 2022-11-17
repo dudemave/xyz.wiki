@@ -54,8 +54,9 @@ tutorial steps
 1. makemigrations & migrate
 1. filling data via shell
 1. adding __str__ function for models
-1. adding was_published_recently
-1. make more queries in the shell
+1. open:
+* adding was_published_recently
+* make more queries in the shell
 
 
 tutorial 3
