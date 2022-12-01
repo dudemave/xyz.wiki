@@ -30,20 +30,34 @@ Models:
   * Charfield
   * DateTimeField
   * Integerfield
-  * ```__str__``` - to tell which quesiton
-  * ```recent()```  - just to show how to assign functions to the model
+* ```__str__``` - to tell which quesiton
+* ```recent()```  - just to show how to assign functions to the model
 
 
 
 Queries and value settings:
-* Question.objects.all()
-* p.question_text = "something"
-* q.save()
-* q.delete()
+
+* Question.objects.all() -> QuerySet
 
 * Question.objects.get(pk=1)    -> Object
 * Question.objects.filter(id=1) -> QuerySet
-* Question.objects.get(pub_date__year=current_year)
+* Question.objects.filter(pk=1) -> QuerySet
+
+* Question.objects.get(pub_date__year=current_year) -> Object - raises error if not unique 
+* Question.objects.filter(question_text__startswith='What')
+
+* p.question_text = "something" -> change attribute, save need
+* q.was_published_recently()  -> run method 
+
+* q.choice_set.all()
+* q.choice_set.count()
+* Choice.objects.filter(question__pub_date__year=current_year)
+
+* q.choice_set.create(choice_text='Not much', votes=0)
+
+* q.save()
+* q.delete()
+
 
 
 tutorial steps
@@ -92,6 +106,14 @@ Choice.objects.filter(question__pub_date__year=current_year)
 c = q.choice_set.filter(choice_text__startswith='Just hacking')
 c.delete()
 ```
+
+Possible Improvements:
+* rename: Choice -> Answers
+* rename: question_text -> q_text
+* rename: choise_text|anser_text -> a_text
+* Question text: "Do you like to eat fish"
+* Answer text: "yes"|"no"
+
 
 tutorial 3
 ----------
