@@ -26,12 +26,11 @@ tutorial 2
 Models:
 * Question-model
 * Choise-model
-* Choise
-* Charfield
-* DateTimeField
-* Integerfield
-* ```__str__``` - to tell which quesiton
-* ```recent()```  - just to show how to assign functions to the model
+** Charfield
+** DateTimeField
+** Integerfield
+** ```__str__``` - to tell which quesiton
+** ```recent()```  - just to show how to assign functions to the model
 
 
 
