@@ -56,11 +56,9 @@ Queries and value settings:
 * q.choice_set.all()
 * q.choice_set.count()
 * Choice.objects.filter(question__pub_date__year=current_year)
-
-.
+  * .
 * q.choice_set.create(choice_text='Not much', votes=0)
-
-.
+  * .
 * q.save()
 * q.delete()
 
