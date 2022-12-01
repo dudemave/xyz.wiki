@@ -38,6 +38,7 @@ Models:
 Queries and value settings:
 
 * Question.objects.all() -> QuerySet
+
 .
 
 * Question.objects.get(pk=1)    -> Object
