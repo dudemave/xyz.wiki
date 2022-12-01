@@ -17,8 +17,9 @@ tutorial 1
 tutorial 2
 ----------
 
-* migration without models
-* migration with models
+Migration
+* without models
+* with models
   * makemigration
   * migrate
 
